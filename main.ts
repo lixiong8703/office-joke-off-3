@@ -14,7 +14,8 @@
 // TOURNAMENT (20 candidates, judged in the judge brief's own order:
 // office anchor -> surprising turn -> originality -> clarity -> tightness.
 // Char/word/sentence counts measured by script, never by eye. Full pool in
-// work-dir candidates.txt; angles banned by REQ.md never entered the pool:
+// work-dir candidates.txt; one banned angle (#13 printer) entered the pool and
+// was cut in Round 1; the other banned angles never entered the pool:
 // reply-all (own v2), raise/standing-desk, plants, out-of-office, thermostat,
 // open-door policy, trust falls, printer, "could've been an email", Monday
 // stand-up, performance reviews, motivational posters, hot-desking, automation,

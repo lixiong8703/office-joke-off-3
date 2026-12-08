@@ -20,7 +20,7 @@ Node 22 program (`main.ts`, no dependencies, no network) to
 
 ## How it was picked
 
-20 candidates from unclaimed office angles, run through a 4-round elimination
+20 candidates (one, #13 printer, from a banned angle and cut in Round 1), run through a 4-round elimination
 tournament in the judge brief's own priority order (office anchor → surprising
 turn → originality → clarity/tightness), with every character/word/sentence
 count measured by script. Full tournament record is in the header comments of
